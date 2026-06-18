@@ -1,3 +1,4 @@
+<img width="1902" height="963" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/352c990d-db8f-4eb6-8acb-88e2bb3ee836" />
 # AutoML Studio
 
 A no-code machine learning platform that lets anyone upload a dataset, pick a task, and get a trained model with explainability, experiment tracking, and data drift monitoring — without writing a single line of code.
