@@ -151,4 +151,11 @@ The `data/` folder includes sample CSVs for testing each feature:
 ## License
 
 This project is open source and available for personal and educational use.
+
+
 <img width="1902" height="963" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/352c990d-db8f-4eb6-8acb-88e2bb3ee836" />
+
+<img width="1896" height="935" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/ff2a88f7-f2c3-4427-ac2c-d4f506803b23" />
+
+<img width="1345" height="639" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/e9433828-34da-4b39-9456-00b66dea9806" />
+
