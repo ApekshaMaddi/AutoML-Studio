@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # Persist MLflow run data outside the container, so it survives restarts
+      - ./mlruns:/app/mlruns
+    container_name: automl-studio-backend
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "8501:8501"
+    environment:
+      # Inside Docker's network, services reach each other by service name,
+      # not "localhost" - so the frontend needs to call "backend", not localhost.
+      - BACKEND_URL=http://backend:8000
+    depends_on:
+      - backend
+    container_name: automl-studio-frontend

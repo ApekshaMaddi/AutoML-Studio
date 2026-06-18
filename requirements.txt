@@ -1,0 +1,13 @@
+streamlit==1.38.0
+pandas==2.2.2
+fastapi==0.115.0
+uvicorn==0.31.0
+python-multipart==0.0.12
+scikit-learn==1.5.2
+requests==2.32.3
+xgboost==2.1.1
+statsmodels==0.14.2
+shap==0.46.0
+mlflow==2.16.2
+numpy<2.0
+scipy
